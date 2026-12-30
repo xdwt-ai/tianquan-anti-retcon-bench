@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tianquan-anti-retcon-bench"
+version = "0.1.0"
+description = "An open, reproducible benchmark for long-form narrative consistency, state tracking, and knowledge-boundary adherence."
+readme = "README.md"
+license = { text = "Apache-2.0 AND CC-BY-NC-SA-4.0" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Xingdongweitu AI", email = "contact@xingdongweitu.com" }
+]
+keywords = ["llm-benchmark", "long-context", "narrative-consistency", "fiction", "evaluation"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://tianquan.xingdongweitu.com/home"
+Organization = "https://github.com/xdwt-ai"
+Repository = "https://github.com/xdwt-ai/tianquan-anti-retcon-bench"
+
+[project.scripts]
+tianquan-bench = "tianquan_bench.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

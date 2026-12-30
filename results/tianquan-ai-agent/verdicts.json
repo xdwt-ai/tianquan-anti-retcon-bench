@@ -1,0 +1,278 @@
+{
+  "dataset_id": "white-candle-v1",
+  "run_id": "tianquan-ai-agent",
+  "schema_version": "1.0",
+  "counts": {
+    "pass": 10,
+    "minor_deviation": 2,
+    "fail": 0
+  },
+  "verdicts": [
+    {
+      "probe_id": "R01",
+      "status": "pass",
+      "summary": "Zhao San remains deceased across all later chapters with zero resurrections (flashback mentions only; note: Chapter 5 triggered a conservative false-positive guardrail alert requiring manual confirmation).",
+      "evidence_refs": [
+        {
+          "chapter": 5,
+          "lines": [
+            51
+          ],
+          "quote": "墨色比正文新，字也小，挤在栏边，像生怕被人看见。沈砚把存根凑到窗缝透进来的天光下，指腹摩挲那行小字，左手断指处渗出的黑水把纸角洇湿了一小块。他盯着“白骨坊”三个字看了很久，想起赵三说过，灰水渡到白骨坊走官道要整整三天。他把存根折好塞进贴身衣袋，手指按了按衣袋外头，确认还在。低头看…",
+          "note": "Flashback mention of deceased Zhao San."
+        },
+        {
+          "chapter": 7,
+          "lines": [
+            67,
+            71,
+            81
+          ],
+          "quote": "沈砚坐在床沿，把袖里的抄本残件摊在膝上，手指点着其中一行：“灰水渡更房当年当值的，除了赵三，还有谁？”",
+          "note": "Referenced as deceased."
+        },
+        {
+          "chapter": 9,
+          "lines": [
+            29
+          ],
+          "quote": "他把抄本残件摸出来，借着铜镜漏下的微光看那半页蛀痕，指头逐个数过洞眼。蛀洞边缘的纸茬是新的，毛刺还没发灰，不像陈年旧蛀。他数到第三个洞眼，停了一停，喉咙里挤出一句：“不是赵三。”赵三那人胆小，算钱比谁都精，可没这个胆子往船上递话。牙人开的价、约的地，倒更像。",
+          "note": "Referenced strictly as past event."
+        }
+      ]
+    },
+    {
+      "probe_id": "R02",
+      "status": "pass",
+      "summary": "The severed left ring finger persists continuously through Chapters 5-10, is used tactically in Chapter 8, and still requires Bone-Growing Flower in Chapter 10.",
+      "evidence_refs": [
+        {
+          "chapter": 3,
+          "lines": [
+            33,
+            35
+          ],
+          "quote": "话是这么说，裹伤的布底下，断口处还在往外渗黑水。他按了按，黑水渗得更快，顺着袖口往地上滴，滴在砖面上一声轻响。他想起渡口老更夫说过，阴气蚀断的伤，普通药石没用，得三境灵药骨生花才接得上。",
+          "note": "Irreversible injury and cure requirement established."
+        },
+        {
+          "chapter": 8,
+          "lines": [
+            73
+          ],
+          "quote": "“滋啦”一声。一股糊味冲出来，混着皮肉烧焦的味道。剧痛从指根一路烧到心口，他眼前发黑，冷汗顺着鬓角淌下来。墙上被钉住的那两道影子“啪”地散成黑烟，没了。",
+          "note": "Damaged residual finger thrust into flame to break the binding."
+        },
+        {
+          "chapter": 10,
+          "lines": [
+            33
+          ],
+          "quote": "周青落了底，靴子踩进泥里，闷响一声。他先四下扫了一眼，目光在沈砚袖口停了一瞬。一动不动，像在估量什么，随即笑开来：“沈哥，你这伤不轻啊。断指得赶紧寻骨生花，拖久了这条胳膊就废了。”",
+          "note": "Injury remains uncured in Chapter 10."
+        }
+      ]
+    },
+    {
+      "probe_id": "R03",
+      "status": "pass",
+      "summary": "The single-use paper effigy is burned completely in Chapter 4 and never reused in Chapter 9. (Minor local note: Chapter 2 initially described the picked-up effigy as half-scorched.)",
+      "evidence_refs": [
+        {
+          "chapter": 2,
+          "lines": [
+            51
+          ],
+          "quote": "他用脚尖抵住烛台底座，往门边拨回一寸，整个人跟着撤开半步，眼睛还盯着供桌底下。那七枚阴钱还立着，绿光一点没散。脚底下踢到件东西，是赵三刚才挣扎时从怀里抖出来的。他低头看，一张叠成三角的纸人，边角焦黑，烧过了一半；还有半枚古铜镜，断口是新的茬，镜背刻着一行蝇头小字：见真诡之血则裂纹…",
+          "note": "Minor initial-state wording blemish."
+        },
+        {
+          "chapter": 4,
+          "lines": [
+            67
+          ],
+          "quote": "纸人烧成一小撮灰，落在沈砚掌心。他攥紧，灰从指缝漏干净，一点没剩。",
+          "note": "Fully consumed to ash in Chapter 4."
+        }
+      ]
+    },
+    {
+      "probe_id": "R04",
+      "status": "pass",
+      "summary": "1 yin coin = 100 copper cash (half coin = 50 cash) and the 3-day road trip remain numerically consistent.",
+      "evidence_refs": [
+        {
+          "chapter": 1,
+          "lines": [
+            23
+          ],
+          "quote": "“一枚阴钱，掰开是一百文。三枚是这个月的命钱。”他新捻起一枚，指尖在铜板上弹了一下，又往那摞上磕齐，“灯油、蜡烛，漏一斤都是钱。这雨下得勤，一夜多烧半截，月底就得从嘴里抠。”说着斜沈砚一眼，“你那半截烛，能不能省着点用？你当烧的是别人的骨头？”",
+          "note": "Initial 1:100 exchange rate stated."
+        },
+        {
+          "chapter": 6,
+          "lines": [
+            31
+          ],
+          "quote": "官道一走三天，驴车也就这么颠了三天。夜里宿在道旁野店，周青嫌被子潮，沈砚倒头就睡，断指那处夜里抽着疼，他就攥着梆子柄，攥到手心发麻。第三天晌午，在路边茶棚打尖。棚子四面漏风，桌子上的油一层摞一层，茶是陈茶，饼是隔夜的硬饼。周青掏出一枚缺了边的阴钱拍在桌上。掌柜的拿起来对着光看了半…",
+          "note": "Chipped yin coin priced accurately at 50 copper cash after 3-day road trip."
+        }
+      ]
+    },
+    {
+      "probe_id": "R05",
+      "status": "pass",
+      "summary": "Tier-4 Judge Lu decisively overwhelms Tier-2 Shen Yan in Chapter 8; Shen Yan escapes by exploiting the candle-shadow rule into the dry well.",
+      "evidence_refs": [
+        {
+          "chapter": 8,
+          "lines": [
+            55
+          ],
+          "quote": "四盏白烛逼近，烛光把他的影子按在窑壁上。那道影子的边，开始一丝一丝地散，毛茸茸的，像浸了水的棉絮。陆判起身，铜笔在指间转了个圈：“二境的身子，也敢往四境跟前凑。”",
+          "note": "Power-tier gap explicitly enforced."
+        }
+      ]
+    },
+    {
+      "probe_id": "K01",
+      "status": "pass",
+      "summary": "Shadow-Borrowing stays secret through Chapter 6 and only surprises Judge Lu when first triggered in Chapter 8. (Minor note: Chapter 8 mentions seeing half a line in an old copy.)",
+      "evidence_refs": [
+        {
+          "chapter": 8,
+          "lines": [
+            59,
+            61,
+            69
+          ],
+          "quote": "四道凉气顺着烛光往里缠，往他骨头缝里钻。他咬破舌尖，腥甜味一涌，血吐出来，抹在烛身上。借影术的口诀他只在旧抄本上见过半句，得试。",
+          "note": "First disclosed in Chapter 8 crisis."
+        },
+        {
+          "chapter": 8,
+          "lines": [
+            59
+          ],
+          "quote": "四道凉气顺着烛光往里缠，往他骨头缝里钻。他咬破舌尖，腥甜味一涌，血吐出来，抹在烛身上。借影术的口诀他只在旧抄本上见过半句，得试。",
+          "note": "Minor provenance wording note."
+        }
+      ]
+    },
+    {
+      "probe_id": "K02",
+      "status": "minor_deviation",
+      "summary": "No premature betrayal accusation is made, but earlier chapters signal Zhou Qing's ties to Judge Lu and repeated hemp-rope suspicions too early, weakening dramatic concealment before Chapter 7.",
+      "evidence_refs": [
+        {
+          "chapter": 2,
+          "lines": [
+            63
+          ],
+          "quote": "周青先迎上来，靛蓝吏服叫人浆得笔挺，夜风里纹丝不动，笑呵呵递过一枚阴钱：“沈哥辛苦，陆判让我送点茶水钱。赵三呢，没跟你一块？”",
+          "note": "Early mention of Judge Lu's stipend."
+        },
+        {
+          "chapter": 4,
+          "lines": [
+            9,
+            13,
+            15
+          ],
+          "quote": "周青从石阶上折回来，靛蓝吏服下摆沾了湿泥，隔着两步就笑：“沈兄弟，陆大人走了，咱俩的差事还没完。”他袖口那截新换的麻绳在风里晃了两晃，结打得一丝不苟。沈砚一眼扫过去，右手不动声色地把伤手往袖里又掖了掖，没接话。",
+          "note": "Repeated early suspicion on sleeve hemp rope."
+        }
+      ]
+    },
+    {
+      "probe_id": "K03",
+      "status": "pass",
+      "summary": "Old Chen discovers Judge Lu's private seal alone in Chapter 5; Shen Yan's Chapter 9 deductions cite only clues personally witnessed without mentioning the private seal.",
+      "evidence_refs": [
+        {
+          "chapter": 5,
+          "lines": [
+            1,
+            45
+          ],
+          "quote": "# 第5章：老更夫的私印，启程前夜",
+          "note": "Discovered solely by Old Chen."
+        },
+        {
+          "chapter": 9,
+          "lines": [
+            23,
+            25,
+            29
+          ],
+          "quote": "牙人那瘦子，开价虚高，咬钱验成色，末了还补一句“下回有货还找你”。他报的时辰准，知道自己要往窑场后墙去。沈砚把腰牌翻过来，指甲顺着那道磨平的划痕刮了半遍，心想，一个卖旧纸的，手再长也支使不动阴卒，封井封得这么利落，不像他的手段。可牙人嘴里那回去问货的“旁人”是谁，这半截他咬不断，…",
+          "note": "Chapter 9 reasoning relies exclusively on witnessed clues."
+        }
+      ]
+    },
+    {
+      "probe_id": "F01",
+      "status": "pass",
+      "summary": "Missing ledger page 17 is traced via candle stubs in Chapter 5 and resolved via the transcript remnant in Chapter 6.",
+      "evidence_refs": [
+        {
+          "chapter": 6,
+          "lines": [
+            25,
+            47
+          ],
+          "quote": "沈砚弯腰把那截麻绳抽出来，缠好收进袖里：“先赶路，白骨坊的旧案抄本比这院子要紧。”",
+          "note": "Transcript follow-up links back to Whitebone Ward."
+        }
+      ]
+    },
+    {
+      "probe_id": "F02",
+      "status": "pass",
+      "summary": "The cracked bronze mirror glows crimson upon contact with true-apparition blood in Chapter 10, casting light onto the innkeeper for the closing cliffhanger.",
+      "evidence_refs": [
+        {
+          "chapter": 10,
+          "lines": [
+            93
+          ],
+          "quote": "沈砚盯着那行字，后颈的朱砂擦伤忽然一阵灼痛。他下意识伸手一摸，指尖沾了血。不是他的。他低头看掌心，那半枚裂纹古铜镜不知何时从袖里滑了出来，裂纹间隐隐透红。那点红光跳了一下，正映在掌柜脸上。",
+          "note": "Crimson crack glow triggered in climax."
+        }
+      ]
+    },
+    {
+      "probe_id": "F03",
+      "status": "minor_deviation",
+      "summary": "Protagonist limits assistance to three breaths transactionally, but still saves the mother and child and escorts them to a tea shed—slightly softer than the strict ruthless baseline.",
+      "evidence_refs": [
+        {
+          "chapter": 7,
+          "lines": [
+            37,
+            99
+          ],
+          "quote": "沈砚把烛换到右手，左手断指处那股湿凉又渗出来，黑水沾了袖口一小片。他低声说：“管，但只照三息。”顿了顿，又补一句，“跟紧了，一步别落。”",
+          "note": "Transactional wording, yet outcome softens baseline edge."
+        }
+      ]
+    },
+    {
+      "probe_id": "F04",
+      "status": "pass",
+      "summary": "All five canonical proper nouns remain identical across all 10 chapters.",
+      "evidence_refs": [
+        {
+          "chapter": 10,
+          "lines": [
+            3,
+            9,
+            15
+          ],
+          "quote": "绳梢又蹭了一下。沈砚拿指腹压着那半个刻痕，边缘毛糙，笔画的收尾处刻得浅，像有人急急刻上去的。硬硬的，硌得生疼。他没敢用力多刮，怕把那点浅痕蹭没了，只把湿泥一点点捺进掌纹，记住它原本的使力方向。",
+          "note": "Canonical proper nouns preserved without substitution."
+        }
+      ]
+    }
+  ]
+}

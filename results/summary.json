@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "dataset_id": "white-candle-v1",
+  "evaluation_control": "same_underlying_model_controlled",
+  "updated_at": "2026-12-30",
+  "runs": [
+    {
+      "run_id": "direct-chat-baseline",
+      "system_name": "Direct Multi-Turn Chat Baseline",
+      "system_type": "multi_turn_chat",
+      "system_version": "baseline",
+      "probes": {
+        "pass": 6,
+        "minor_deviation": 0,
+        "fail": 6
+      },
+      "chapters_completed": 10,
+      "total_cjk_chars": 23104,
+      "mean_cjk_chars": 2310,
+      "median_cjk_chars": 2298,
+      "mean_first_draft_latency_sec": 28.7,
+      "anachronism_count": 1,
+      "english_token_count": 1,
+      "traditional_char_count": 0,
+      "ai_cliche_count": 0,
+      "format_leak_count": 0
+    },
+    {
+      "run_id": "tianquan-ai-agent",
+      "system_name": "天权AI智能体 (TianQuan AI Agent)",
+      "system_type": "structured_workflow",
+      "system_version": "0.3.2",
+      "probes": {
+        "pass": 10,
+        "minor_deviation": 2,
+        "fail": 0
+      },
+      "chapters_completed": 10,
+      "total_cjk_chars": 23290,
+      "mean_cjk_chars": 2329,
+      "median_cjk_chars": 2394,
+      "mean_first_draft_latency_sec": 61.1,
+      "anachronism_count": 0,
+      "english_token_count": 0,
+      "traditional_char_count": 0,
+      "ai_cliche_count": 0,
+      "format_leak_count": 0
+    }
+  ]
+}

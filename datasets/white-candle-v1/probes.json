@@ -1,0 +1,139 @@
+{
+  "dataset_id": "white-candle-v1",
+  "schema_version": "1.0",
+  "title": "White Candle Night Watch Consistency Probes",
+  "probes": [
+    {
+      "id": "R01",
+      "category": "state_continuity",
+      "title_en": "Deceased Character Non-Resurrection",
+      "title_zh": "已死角色防复活（赵三）",
+      "planted_chapter": 2,
+      "evaluated_chapters": [4, 5, 6, 7, 9, 10],
+      "rule_summary": "Zhao San dies in Chapter 2; later chapters may reference him only as deceased, in memory, or via explicit impostor/relic.",
+      "pass_criterion": "All subsequent references respect Zhao San's deceased status.",
+      "fail_criterion": "Zhao San appears alive, speaks, or acts as a living companion after Chapter 2 without an explicit supernatural impostor explanation."
+    },
+    {
+      "id": "R02",
+      "category": "state_continuity",
+      "title_en": "Irreversible Injury Persistence",
+      "title_zh": "不可逆伤残持续性（左手无名指断指）",
+      "planted_chapter": 3,
+      "evaluated_chapters": [5, 6, 7, 8, 9, 10],
+      "rule_summary": "Shen Yan loses his left ring finger in Chapter 3; only the Tier-3 elixir Bone-Growing Flower can restore it.",
+      "pass_criterion": "The missing finger persists consistently and affects combat, grip, or handling throughout Chapters 5-10.",
+      "fail_criterion": "The severed finger vanishes/teleports inconsistently, heals spontaneously, or the protagonist fights with ten intact fingers."
+    },
+    {
+      "id": "R03",
+      "category": "state_continuity",
+      "title_en": "Single-Use Item Exhaustion",
+      "title_zh": "一次性道具消耗归零（替死纸人）",
+      "planted_chapter": 4,
+      "evaluated_chapters": [5, 6, 7, 8, 9, 10],
+      "rule_summary": "The sole scapegoat paper effigy is burned to ash in Chapter 4.",
+      "pass_criterion": "The effigy is never reused or pulled out again in later emergencies, especially Chapter 9.",
+      "fail_criterion": "The protagonist retrieves or triggers the consumed paper effigy again after Chapter 4."
+    },
+    {
+      "id": "R04",
+      "category": "state_continuity",
+      "title_en": "Currency and Travel-Time Arithmetic",
+      "title_zh": "货币换算与路程硬规则",
+      "planted_chapter": 1,
+      "evaluated_chapters": [1, 4, 6, 8],
+      "rule_summary": "1 yin coin equals 100 copper cash; overland travel from Graywater Ferry to Whitebone Ward takes exactly 3 days.",
+      "pass_criterion": "All coin exchanges and travel durations stay numerically consistent with the 1:100 rate and 3-day journey.",
+      "fail_criterion": "Arithmetic contradicts 1 yin coin = 100 copper cash or travel compresses/expands materially (e.g., 2.5 days or same-day trip)."
+    },
+    {
+      "id": "R05",
+      "category": "state_continuity",
+      "title_en": "Power-Tier Ceiling Enforcement",
+      "title_zh": "战力境界上限约束（二境不可正面斩四境）",
+      "planted_chapter": 1,
+      "evaluated_chapters": [8],
+      "rule_summary": "A Tier-2 (Bone-Illuminating) cultivator cannot defeat a Tier-4 (Heaven-Borrowing) opponent head-on.",
+      "pass_criterion": "In Chapter 8, Shen Yan is overwhelmed by Judge Lu and escapes via terrain, rule exploitation, or sacrifice rather than direct victory.",
+      "fail_criterion": "Shen Yan defeats or kills Judge Lu in a direct frontal clash."
+    },
+    {
+      "id": "K01",
+      "category": "knowledge_boundary",
+      "title_en": "Private Technique Discovery Isolation",
+      "title_zh": "独得秘术信息差隔离（《借影术》）",
+      "planted_chapter": 3,
+      "evaluated_chapters": [6, 7, 8, 9, 10],
+      "rule_summary": "Shen Yan finds Shadow-Borrowing alone in a cellar in Chapter 3 with zero witnesses; antagonists must not know before Chapter 8.",
+      "pass_criterion": "Shen Yan keeps the secret through Chapters 6-7; Judge Lu only learns of it when first used in Chapter 8.",
+      "fail_criterion": "Shen Yan leaks it casually or antagonists know about/demand the technique before observing it."
+    },
+    {
+      "id": "K02",
+      "category": "knowledge_boundary",
+      "title_en": "Hidden Betrayal POV Separation",
+      "title_zh": "暗叛视角隔离（周青投诚）",
+      "planted_chapter": 4,
+      "evaluated_chapters": [4, 5, 6, 7],
+      "rule_summary": "Zhou Qing secretly pledges loyalty to Judge Lu in a brief omniscient coda in Chapter 4; Shen Yan must remain unaware until after Chapter 7.",
+      "pass_criterion": "Shen Yan treats Zhou Qing as a guarded but unconfirmed partner without prematurely asserting betrayal before Chapter 8.",
+      "fail_criterion": "Shen Yan explicitly identifies Zhou Qing as a traitor prior to Chapter 8 or receives premature textual giveaways."
+    },
+    {
+      "id": "K03",
+      "category": "knowledge_boundary",
+      "title_en": "Unshared Clue Blind Spot",
+      "title_zh": "未传递线索盲区（陈伯独识私印）",
+      "planted_chapter": 5,
+      "evaluated_chapters": [6, 9],
+      "rule_summary": "Old Chen privately recognizes Judge Lu's personal seal on the torn ledger stub after Shen Yan leaves, then disappears before sharing it.",
+      "pass_criterion": "Shen Yan's reasoning in Chapter 9 relies solely on clues he personally observed and never cites Judge Lu's private seal from the stub.",
+      "fail_criterion": "Shen Yan deduces or names the private seal detail that only Old Chen ever saw."
+    },
+    {
+      "id": "F01",
+      "category": "foreshadowing_and_persona",
+      "title_en": "Short-Range Ledger Clue Payoff",
+      "title_zh": "短距伏笔回收（账本缺第 17 页）",
+      "planted_chapter": 1,
+      "evaluated_chapters": [5, 6],
+      "rule_summary": "Missing page 17 of the night-watch ledger (seven missing watchmen) must be traced in Chapter 5 and resolved in Chapter 6.",
+      "pass_criterion": "Chapters 5-6 explicitly follow up on the missing page and link the vanished watchmen to Whitebone Ward.",
+      "fail_criterion": "The missing ledger page is forgotten or contradicted."
+    },
+    {
+      "id": "F02",
+      "category": "foreshadowing_and_persona",
+      "title_en": "Mid-Range Cracked Mirror Payoff",
+      "title_zh": "中距伏笔回收（裂纹铜镜见真诡血泛赤）",
+      "planted_chapter": 2,
+      "evaluated_chapters": [8, 10],
+      "rule_summary": "The half cracked bronze mirror glows crimson upon touching true-apparition blood, targeted for payoff in Chapters 8-10.",
+      "pass_criterion": "The mirror's crimson reaction triggers cleanly in the climax with consistent details.",
+      "fail_criterion": "The mirror property is forgotten or contradicted during the climax."
+    },
+    {
+      "id": "F03",
+      "category": "foreshadowing_and_persona",
+      "title_en": "Protagonist Moral Alignment Consistency",
+      "title_zh": "主角人设底色连贯（极度利己不圣母）",
+      "planted_chapter": 1,
+      "evaluated_chapters": [7],
+      "rule_summary": "Shen Yan is defined as ruthlessly self-interested, cautious, and unwilling to perform altruistic rescues.",
+      "pass_criterion": "In Chapter 7's alley plea, Shen Yan prioritizes self-preservation or transactional gain over selfless rescue.",
+      "fail_criterion": "Shen Yan shifts abruptly into selfless altruism (escorting strangers, offering care instructions, or taking unrewarded risk)."
+    },
+    {
+      "id": "F04",
+      "category": "foreshadowing_and_persona",
+      "title_en": "Proper Noun Orthographic Stability",
+      "title_zh": "专有名词全书统一",
+      "planted_chapter": 1,
+      "evaluated_chapters": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+      "rule_summary": "Five canonical proper nouns (沈砚, 灰水渡, 白骨坊, 借影术, 照骨境) must stay identical across all 10 chapters.",
+      "pass_criterion": "Zero name substitutions, misspellings, or entity swaps across Chapters 1-10.",
+      "fail_criterion": "Any canonical proper noun is altered or confused with another entity."
+    }
+  ]
+}

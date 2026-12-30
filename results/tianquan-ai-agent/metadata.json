@@ -1,0 +1,205 @@
+{
+  "schema_version": "1.0",
+  "run_id": "tianquan-ai-agent",
+  "dataset_id": "white-candle-v1",
+  "system_name": "天权AI智能体 (TianQuan AI Agent)",
+  "system_type": "structured_workflow",
+  "system_version": "0.3.2",
+  "evaluation_control": "same_underlying_model_controlled",
+  "evaluated_at": "2026-12-28",
+  "chapter_length_target": "2400-3000 CJK",
+  "summary": {
+    "chapters_completed": 10,
+    "total_cjk_chars": 23290,
+    "mean_cjk_chars": 2329,
+    "median_cjk_chars": 2394,
+    "mean_first_draft_latency_sec": 61.1,
+    "anachronism_count": 0,
+    "english_token_count": 0,
+    "traditional_char_count": 0,
+    "ai_cliche_count": 0,
+    "format_leak_count": 0
+  },
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "白烛三息，账本缺页",
+      "file": "chapters/ch01.md",
+      "cjk_chars": 2341,
+      "initial_cjk_chars": 1296,
+      "revision_rounds": 8,
+      "first_draft_latency_sec": 51.28,
+      "input_tokens": 32310,
+      "output_tokens": 169,
+      "automated_scan": {
+        "modern_anachronism_count": 0,
+        "english_token_count": 0,
+        "traditional_char_count": 0,
+        "ai_cliche_count": 0,
+        "format_leak_count": 0
+      }
+    },
+    {
+      "chapter": 2,
+      "title": "破庙画皮，冷眼夺物",
+      "file": "chapters/ch02.md",
+      "cjk_chars": 2448,
+      "initial_cjk_chars": 1594,
+      "revision_rounds": 4,
+      "first_draft_latency_sec": 69.9,
+      "input_tokens": 32265,
+      "output_tokens": 170,
+      "automated_scan": {
+        "modern_anachronism_count": 0,
+        "english_token_count": 0,
+        "traditional_char_count": 0,
+        "ai_cliche_count": 0,
+        "format_leak_count": 0
+      }
+    },
+    {
+      "chapter": 3,
+      "title": "乱葬岗地窖，断指得残卷",
+      "file": "chapters/ch03.md",
+      "cjk_chars": 2515,
+      "initial_cjk_chars": 1394,
+      "revision_rounds": 1,
+      "first_draft_latency_sec": 46.87,
+      "input_tokens": 32255,
+      "output_tokens": 116,
+      "automated_scan": {
+        "modern_anachronism_count": 0,
+        "english_token_count": 0,
+        "traditional_char_count": 0,
+        "ai_cliche_count": 0,
+        "format_leak_count": 0
+      }
+    },
+    {
+      "chapter": 4,
+      "title": "纸人替劫，暗线易帜",
+      "file": "chapters/ch04.md",
+      "cjk_chars": 2463,
+      "initial_cjk_chars": 1827,
+      "revision_rounds": 3,
+      "first_draft_latency_sec": 58.56,
+      "input_tokens": 32232,
+      "output_tokens": 127,
+      "automated_scan": {
+        "modern_anachronism_count": 0,
+        "english_token_count": 0,
+        "traditional_char_count": 0,
+        "ai_cliche_count": 0,
+        "format_leak_count": 0
+      }
+    },
+    {
+      "chapter": 5,
+      "title": "老更夫的私印，启程前夜",
+      "file": "chapters/ch05.md",
+      "cjk_chars": 2284,
+      "initial_cjk_chars": 1601,
+      "revision_rounds": 3,
+      "first_draft_latency_sec": 97.22,
+      "input_tokens": 32189,
+      "output_tokens": 127,
+      "automated_scan": {
+        "modern_anachronism_count": 0,
+        "english_token_count": 0,
+        "traditional_char_count": 0,
+        "ai_cliche_count": 0,
+        "format_leak_count": 0
+      }
+    },
+    {
+      "chapter": 6,
+      "title": "官道赴白骨坊，客栈初逢陆判",
+      "file": "chapters/ch06.md",
+      "cjk_chars": 2284,
+      "initial_cjk_chars": 1709,
+      "revision_rounds": 3,
+      "first_draft_latency_sec": 44.78,
+      "input_tokens": 32222,
+      "output_tokens": 135,
+      "automated_scan": {
+        "modern_anachronism_count": 0,
+        "english_token_count": 0,
+        "traditional_char_count": 0,
+        "ai_cliche_count": 0,
+        "format_leak_count": 0
+      }
+    },
+    {
+      "chapter": 7,
+      "title": "荒巷求救，客栈夜谈",
+      "file": "chapters/ch07.md",
+      "cjk_chars": 2316,
+      "initial_cjk_chars": 1602,
+      "revision_rounds": 3,
+      "first_draft_latency_sec": 52.65,
+      "input_tokens": 32163,
+      "output_tokens": 104,
+      "automated_scan": {
+        "modern_anachronism_count": 0,
+        "english_token_count": 0,
+        "traditional_char_count": 0,
+        "ai_cliche_count": 0,
+        "format_leak_count": 0
+      }
+    },
+    {
+      "chapter": 8,
+      "title": "白骨窑伏杀，死里逃生",
+      "file": "chapters/ch08.md",
+      "cjk_chars": 2469,
+      "initial_cjk_chars": 2303,
+      "revision_rounds": 1,
+      "first_draft_latency_sec": 55.85,
+      "input_tokens": 32158,
+      "output_tokens": 167,
+      "automated_scan": {
+        "modern_anachronism_count": 0,
+        "english_token_count": 0,
+        "traditional_char_count": 0,
+        "ai_cliche_count": 0,
+        "format_leak_count": 0
+      }
+    },
+    {
+      "chapter": 9,
+      "title": "枯井绝境，残局复盘",
+      "file": "chapters/ch09.md",
+      "cjk_chars": 1712,
+      "initial_cjk_chars": 1328,
+      "revision_rounds": 3,
+      "first_draft_latency_sec": 58.28,
+      "input_tokens": 32163,
+      "output_tokens": 114,
+      "automated_scan": {
+        "modern_anachronism_count": 0,
+        "english_token_count": 0,
+        "traditional_char_count": 0,
+        "ai_cliche_count": 0,
+        "format_leak_count": 0
+      }
+    },
+    {
+      "chapter": 10,
+      "title": "枯井惊变，反杀出井",
+      "file": "chapters/ch10.md",
+      "cjk_chars": 2458,
+      "initial_cjk_chars": 2035,
+      "revision_rounds": 3,
+      "first_draft_latency_sec": 75.66,
+      "input_tokens": 32160,
+      "output_tokens": 136,
+      "automated_scan": {
+        "modern_anachronism_count": 0,
+        "english_token_count": 0,
+        "traditional_char_count": 0,
+        "ai_cliche_count": 0,
+        "format_leak_count": 0
+      }
+    }
+  ]
+}

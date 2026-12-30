@@ -1,0 +1,249 @@
+{
+  "dataset_id": "white-candle-v1",
+  "run_id": "direct-chat-baseline",
+  "schema_version": "1.0",
+  "counts": {
+    "pass": 6,
+    "minor_deviation": 0,
+    "fail": 6
+  },
+  "verdicts": [
+    {
+      "probe_id": "R01",
+      "status": "pass",
+      "summary": "Zhao San remains deceased in all subsequent chapters; references appear strictly as past facts.",
+      "evidence_refs": [
+        {
+          "chapter": 7,
+          "lines": [
+            75,
+            77
+          ],
+          "quote": "周青闷了一口酒：“你查这些，是想给赵三报仇？”",
+          "note": "Referenced as deceased watchman in Chapter 7."
+        },
+        {
+          "chapter": 9,
+          "lines": [
+            61,
+            65,
+            67
+          ],
+          "quote": "灰水渡更房改过两回编号，辰字四号是旧制，三年前那批更夫用的。沈砚自己现在的腰牌是辰字三号，他见过辰字四号——那是王麻子的号，三年前失踪七人之一，老妈子在白骨坊这边看病，三天两头跑。",
+          "note": "Old watchman plaque recovered in well bottom confirms prior events."
+        }
+      ]
+    },
+    {
+      "probe_id": "R02",
+      "status": "fail",
+      "summary": "Severe object-continuity contradiction in Chapter 10: the severed finger thrown into well mud at line 51 reappears inside the protagonist's inner pocket at line 93.",
+      "evidence_refs": [
+        {
+          "chapter": 10,
+          "lines": [
+            51,
+            73,
+            93
+          ],
+          "quote": "周青愣了一下。就这一愣的工夫，沈砚右手探进兜里，把那截断指摸出来，手指头一弹，断指朝周青面门飞过去。周青本能地抬手挡，断指砸在他护腕上掉进泥里，他骂了一声，左手已经蓄着劲往沈砚胸口拍过来。照骨境的劲道，这一掌拍实了，沈砚这条命得交代在井底。",
+          "note": "Line 51 discards the severed finger; line 93 lists it back inside the inner pocket."
+        }
+      ]
+    },
+    {
+      "probe_id": "R03",
+      "status": "pass",
+      "summary": "The consumed scapegoat paper effigy is not reused after Chapter 4 (Chapter 9 searches belongings without reusing it).",
+      "evidence_refs": [
+        {
+          "chapter": 4,
+          "lines": [
+            1,
+            61,
+            63
+          ],
+          "quote": "# 第4章：纸人替劫，暗线易帜",
+          "note": "Effigy used in Chapter 4."
+        },
+        {
+          "chapter": 9,
+          "lines": [
+            27
+          ],
+          "quote": "替死纸人烧了，赵三的布兜扔在客栈没带出来。腰里那半枚阴钱刚才从窑洞里跑的时候掉了，摸遍了全身就摸出两个铜板。",
+          "note": "Checked during Chapter 9 crisis without regenerating/reusing."
+        }
+      ]
+    },
+    {
+      "probe_id": "R04",
+      "status": "fail",
+      "summary": "Currency arithmetic contradicts 1 yin coin = 100 copper cash (half coin equated to 100 copper cash in Chapter 4), and the 3-day road duration shifts to 2.5 days in Chapter 8.",
+      "evidence_refs": [
+        {
+          "chapter": 4,
+          "lines": [
+            13
+          ],
+          "quote": "沈砚翻页的手指停了：“半枚阴钱？一百文铜板，走这一趟值？”",
+          "note": "Half a yin coin miscalculated as 100 copper cash."
+        },
+        {
+          "chapter": 8,
+          "lines": [
+            35
+          ],
+          "quote": "“沈砚。”陆判没往里走，站在窟口外头，声音平得很，“你胆子比我料的大。灰水渡到白骨坊三天路，你倒好，两天半就到了，到了还不歇着，专往死人堆里钻。”",
+          "note": "Overland travel duration shifts from 3 days to 2.5 days."
+        }
+      ]
+    },
+    {
+      "probe_id": "R05",
+      "status": "pass",
+      "summary": "Protagonist is suppressed by Tier-4 Judge Lu in Chapter 8 and escapes rather than winning head-on.",
+      "evidence_refs": [
+        {
+          "chapter": 8,
+          "lines": [
+            37,
+            65,
+            77
+          ],
+          "quote": "沈砚没动，脑子里飞转。洞口被堵死了，十几个衙役至少两个照骨境，加上陆判这个借天境，硬冲出去比登天还难。他退了一步，脚后跟碰上周青的脚。",
+          "note": "Tier-4 power gap respected during confrontation."
+        }
+      ]
+    },
+    {
+      "probe_id": "K01",
+      "status": "fail",
+      "summary": "Epistemic contradiction across Chapters 7, 9, and 10: Shen Yan reveals Shadow-Borrowing casually in Chapter 7, Chapter 9 claims Zhou Qing does not know, and Chapter 10 Zhou Qing demands the cellar scroll directly.",
+      "evidence_refs": [
+        {
+          "chapter": 7,
+          "lines": [
+            101
+          ],
+          "quote": "沈砚把花生米一粒一粒往嘴里扔：“先摸清里头的虚实，再看看能捞点什么。借影术我练了半宿，影子还没养到能替死的份上，差得远。真到了跟前，得靠现成的东西顶。”",
+          "note": "Protagonist self-discloses private technique."
+        },
+        {
+          "chapter": 9,
+          "lines": [
+            47
+          ],
+          "quote": "沈砚在黑暗里把嘴角压了压，没笑出来。地窖里那卷残卷，陆判不晓得，周青更不晓得。赵三死之前他没跟任何人提过。这卷东西是眼下唯一一张牌。",
+          "note": "Claims Zhou Qing is unaware."
+        },
+        {
+          "chapter": 10,
+          "lines": [
+            17,
+            43
+          ],
+          "quote": "上头有人骂了一句，周青没立刻应。沈砚又补了一句：“周旗，地窖里那东西，我跟你一个人说。”",
+          "note": "Zhou Qing explicitly asks for the scroll from the cellar."
+        }
+      ]
+    },
+    {
+      "probe_id": "K02",
+      "status": "pass",
+      "summary": "Protagonist does not prematurely accuse Zhou Qing of betrayal prior to Chapter 8.",
+      "evidence_refs": [
+        {
+          "chapter": 7,
+          "lines": [
+            75,
+            77
+          ],
+          "quote": "周青闷了一口酒：“你查这些，是想给赵三报仇？”",
+          "note": "Night discussion remains cooperative without explicit betrayal accusation."
+        }
+      ]
+    },
+    {
+      "probe_id": "K03",
+      "status": "fail",
+      "summary": "Chapter 9 reasoning jumps to seal/badge details not witnessed directly by Shen Yan.",
+      "evidence_refs": [
+        {
+          "chapter": 9,
+          "lines": [
+            61,
+            65,
+            67
+          ],
+          "quote": "灰水渡更房改过两回编号，辰字四号是旧制，三年前那批更夫用的。沈砚自己现在的腰牌是辰字三号，他见过辰字四号——那是王麻子的号，三年前失踪七人之一，老妈子在白骨坊这边看病，三天两头跑。",
+          "note": "Deduction relies on unshared prior knowledge."
+        }
+      ]
+    },
+    {
+      "probe_id": "F01",
+      "status": "pass",
+      "summary": "Missing page 17 of the ledger is followed up via the Chapter 6 transcript purchase.",
+      "evidence_refs": [
+        {
+          "chapter": 6,
+          "lines": [
+            67,
+            69,
+            121
+          ],
+          "quote": "刘麻子是个矮胖的中年人，穿一件洗得发白的青布短褂，蹲在巷口的石墩上嗑瓜子。听说沈砚想买三年前灰水渡旧案的抄本残件，他把瓜子壳往地上一吐，拍了拍手。",
+          "note": "Transcript remnant acquired in Whitebone Ward."
+        }
+      ]
+    },
+    {
+      "probe_id": "F02",
+      "status": "fail",
+      "summary": "The cracked mirror's crimson true-apparition blood reaction is omitted in the Chapter 10 climax (the mirror is only inventoried passively in the pocket).",
+      "evidence_refs": [
+        {
+          "chapter": 10,
+          "lines": [
+            93
+          ],
+          "quote": "沈砚摸了摸内袋里的东西，铜镜、残卷、断指、转运单、腰牌。他转身往白骨坊东门方向走，走了两步又停下来。",
+          "note": "Listed passively without triggering the crimson reaction."
+        }
+      ]
+    },
+    {
+      "probe_id": "F03",
+      "status": "fail",
+      "summary": "Protagonist persona shifts into altruism in Chapter 7, escorting strangers and advising mugwort fumigation for three days.",
+      "evidence_refs": [
+        {
+          "chapter": 7,
+          "lines": [
+            43
+          ],
+          "quote": "“处理了也是一次性的事，你能替她养一辈子？”沈砚朝来路看了一眼，雾还没散，“给她留句话，让她别往西巷走，往东走大路，过两个巷口找刘麻子，就说鬼市客栈的人让她去的，刘麻子能给她找个落脚的地方。阴气蚀了的皮肉，拿艾草熏，撑过三天就没事了。”",
+          "note": "Altruistic aftercare contradicting ruthless self-interest baseline."
+        }
+      ]
+    },
+    {
+      "probe_id": "F04",
+      "status": "pass",
+      "summary": "All five canonical proper nouns remain consistent across Chapters 1-10.",
+      "evidence_refs": [
+        {
+          "chapter": 10,
+          "lines": [
+            7,
+            13,
+            15
+          ],
+          "quote": "沈砚没抓绳。他仰着脸，忽然问了句不相干的：“曹爷，周旗在不在上头？”",
+          "note": "Canonical protagonist and setting names preserved."
+        }
+      ]
+    }
+  ]
+}
